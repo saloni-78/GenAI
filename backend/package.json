@@ -1,0 +1,21 @@
+{
+  "name": "et-ai-concierge-backend",
+  "version": "1.0.0",
+  "description": "Express backend for the ET AI Concierge project using Ollama.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "economic-times",
+    "ollama",
+    "express",
+    "ai-concierge"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
